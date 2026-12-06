@@ -1,0 +1,9 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+NSTherm = "f04e4522-e9e2-42a4-9796-7882b9b067fb"
+
+[compat]
+Documenter = "1"
+
+[sources]
+NSTherm = {path = ".."}

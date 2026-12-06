@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use NSTherm in published work, please cite it as below, together with the papers of the physics modules you use."
+title: "NSTherm: thermal evolution of neutron stars with axion emission"
+type: software
+authors:
+  - family-names: Fabbri
+    given-names: Lorenzo
+    affiliation: "University of Minho"
+license: MIT
+keywords:
+  - neutron stars
+  - neutron star cooling
+  - axions
+  - Julia

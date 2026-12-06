@@ -1,0 +1,8 @@
+# full solver (150 cells, NSTherm TOV) vs isothermal tables at posterior draws: T_s at the star's prior-centre age
+source	log10_fa	log10_eta	M	log10_age	Ts_iso	Ts_full	ratio
+PSR J0538+2817	9.705	-8.26	1.441	4.55	8.6671e+05	8.6575e+05	1.0011
+PSR B0833-45 (Vela)	9.705	-16.44	1.770	3.97	8.5885e+05	8.5844e+05	1.0005
+PSR J0538+2817	9.849	-7.59	1.708	4.55	8.0080e+05	8.0332e+05	0.9969
+PSR B0833-45 (Vela)	9.849	-15.51	1.763	3.97	8.6369e+05	8.6305e+05	1.0007
+PSR J0538+2817	9.667	-10.36	1.559	4.55	9.3571e+05	9.3427e+05	1.0015
+PSR B0833-45 (Vela)	9.667	-15.56	1.772	3.97	8.6218e+05	8.6186e+05	1.0004

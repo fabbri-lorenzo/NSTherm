@@ -1,0 +1,38 @@
+# Julia
+Manifest.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# outputs of the example scripts (examples/axion_fit keeps its results)
+examples/*.tsv
+examples/*.toml
+
+# documentation build and LaTeX auxiliary files
+docs/build/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python and editors
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+
+# benchmarks: inputs, scripts, reference data and figures of published papers
+# stay local; only the result plots (benchmarks/<name>/*.png) are distributed
+benchmarks_pending/
+benchmarks/**
+!benchmarks/**/
+!benchmarks/*/*.png
+# B4's plot shows the published figure in the background
+benchmarks/axion_buschmann2022/comparison.png
+
+# design document drafts (current and archived)
+docs/design_document.*
+docs/archive/

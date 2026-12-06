@@ -1,0 +1,38 @@
+name = "NSTherm"
+uuid = "f04e4522-e9e2-42a4-9796-7882b9b067fb"
+version = "0.7.0"
+authors = ["Lorenzo Fabbri"]
+
+[deps]
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+OrdinaryDiffEqRosenbrock = "43230ef6-c299-4910-a778-202eb28ce4ce"
+OrdinaryDiffEqVerner = "79d7bb75-1356-48c1-b8c0-6832512096c2"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+[compat]
+Dates = "1"
+ForwardDiff = "1"
+LinearAlgebra = "1"
+OrdinaryDiffEqRosenbrock = "2"
+OrdinaryDiffEqVerner = "2"
+Printf = "1"
+Random = "1"
+SHA = "0.7, 1"
+SciMLBase = "3"
+SpecialFunctions = "2.9.2"
+TOML = "1"
+Test = "1"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
